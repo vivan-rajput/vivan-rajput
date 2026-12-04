@@ -21,6 +21,11 @@ I'm Vivan, and I'm learning to use Git and GitHub for my projects.
 
 </details>
 
+## Projects
+
+- [DeveloperPortfolio](https://github.com/vivan-rajput/DeveloperPortfolio) — my CS Fundamentals capstone on Linux, Bash backups and working with JSON APIs.
+- [DSA practice](https://github.com/vivan-rajput/dsa-practice) — Python exercises in searching and sliding windows.
+
 ## Pixel Runner
 
 <picture>
